@@ -149,8 +149,8 @@ Issues and pull requests are welcome.
 
 ## Support
 
-TD Remote stays free. If it saved your show, you can [support it](https://pay.airwallex.com/sghonzvubdnj): $20 basic
-support, $50 great contribution, $100 last-minute save, or any amount you like, in your own currency. We keep all our
+TD Remote stays free. If it saved your show, you can support it: [$20 basic support](https://pay.airwallex.com/sgtetq7k87sukvuxl1tx2srkaly),
+[$50 great contribution](https://pay.airwallex.com/sgcvarlpuq38ctk656t27fnibqm) or [$100 last-minute save](https://pay.airwallex.com/sg7cxm71usj9otxip91tunng5oz). We keep all our
 information in Singapore, so payments go through Airwallex in Singapore.
 
 For bigger projects, custom tools or AI integrations, see [pulsarinteractive.ai](https://pulsarinteractive.ai).
